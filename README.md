@@ -4,13 +4,15 @@ A Claude skill that writes the application everyone else's AI is sending, then h
 
 ## Example (made-up applicant)
 
-**What everyone else is sending**
+**Typical AI version**
 
-> I'm excited to apply for the Operations Associate role. With strong problem-solving skills and a passion for efficiency, I thrive in fast-paced environments.
+> I'm a data-driven marketer with a proven track record of optimising campaigns.
 
-**What you're sending**
+**With Rival Draft**
 
-> Our café kept running out of milk on Saturdays. I counted cups for three weeks, found we were ordering for weekdays, and moved the delivery to Friday. I'd like to do that kind of work as your Operations Associate. Could we talk for 15 minutes this week?
+> Our best-performing ad was bringing in people who never bought anything. I moved its budget to the second-best ad, and sales went up.
+
+*The skill asked: "When did the numbers look good but turn out to be wrong?"*
 
 ## Who it's for
 
